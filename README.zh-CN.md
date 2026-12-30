@@ -4,7 +4,11 @@
 
 [English](README.md) · [制作流程](docs/workflow.md) · [命令与配置](docs/commands.md) · [目视验收](docs/qa.md) · [发行说明 v1.0.0](RELEASE.md)
 
-[交互布样](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/?lang=zh)
+[![Chatty 与 Roxy 数字手办实渲](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/art/01-cover.jpg)](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/?lang=zh)
+
+[双角色展厅](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/?lang=zh) · [交互布样](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/study/?lang=zh) · [Chatty](https://github.com/yanxingsheng2021gz-max/Chatty-3D) · [Roxy](https://github.com/yanxingsheng2021gz-max/Roxy-3D)
+
+角色设定参考：[ZipZipPipe《大AI和小AI们》](https://www.bilibili.com/video/BV1tE9XBbErS/) ｜ 非商业手办改编与美术监修：**Moris**。
 
 手指握住道具时看起来别扭，问题出在骨骼朝向、指尖形状，还是指甲贴图？用同机位对照缩小范围，再查网格、材质和动作，每次验证一个判断。
 

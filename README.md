@@ -4,7 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Workflow](docs/workflow.md) · [Command reference](docs/commands.md) · [Visual QA](docs/qa.md) · [Release v1.0.0](RELEASE.md)
 
-[Interactive fabric study](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/)
+[![Chatty and Roxy, two digital figures by Moris](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/art/01-cover.jpg)](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/)
+
+[Figure gallery](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/) · [Interactive fabric study](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/study/) · [Chatty](https://github.com/yanxingsheng2021gz-max/Chatty-3D) · [Roxy](https://github.com/yanxingsheng2021gz-max/Roxy-3D)
+
+Character inspiration: [ZipZipPipe](https://www.bilibili.com/video/BV1tE9XBbErS/) · Noncommercial figure adaptation: **Moris**.
 
 A hand looks wrong around a prop. Is the bone rotated, the fingertip compressed, or the nail texture off center? AI Figure Studio pairs matched views with mesh, material and motion checks so you can test one explanation at a time.
 

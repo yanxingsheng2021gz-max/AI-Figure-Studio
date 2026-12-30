@@ -2,3 +2,14 @@
 !.gitignore
 !.nojekyll
 !index.html
+!art/
+!art/cases/
+!art/01-cover.jpg
+!art/special.jpg
+!art/chatty-compare.jpg
+!art/roxy-compare.jpg
+!art/craft.jpg
+!art/cases/knot.jpg
+!art/cases/grip.jpg
+!study/
+!study/index.html

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src blob: data:; worker-src blob:">
+  <title>Figure Studio</title>
+  <style>/*css*/</style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <header>
+    <div class="brand"><i data-icon="Layers"></i><div><strong>Figure Studio</strong><span id="asset"></span></div></div>
+    <nav>
+      <button id="spin" aria-pressed="false"><i data-icon="Rotate3D"></i></button>
+      <button id="reset"><i data-icon="Scan"></i></button>
+      <button id="capture"><i data-icon="Camera"></i></button>
+      <button id="full"><i data-icon="Maximize"></i></button>
+    </nav>
+  </header>
+  <main id="finishes"></main>
+  <div id="motion" hidden>
+    <button id="play"><i data-icon="Play"></i></button>
+    <select id="clip"></select>
+    <input id="time" type="range" min="0" max="1" value="0" step="0.001">
+    <output id="clock">0.0 s</output>
+    <button id="rewind"><i data-icon="RotateCcw"></i></button>
+  </div>
+  <div id="notice" role="status">Loading…</div>
+  <!-- /*vendors*/ -->
+  <script id="payload" type="application/octet-stream">/*model*/</script>
+  <script id="options" type="application/json">/*options*/</script>
+  <script>/*app*/</script>
+</body>
+</html>

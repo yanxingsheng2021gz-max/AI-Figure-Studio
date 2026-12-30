@@ -4,6 +4,8 @@
 
 [English](README.md) · [制作流程](docs/workflow.md) · [命令与配置](docs/commands.md) · [目视验收](docs/qa.md) · [发行说明 v1.0.0](RELEASE.md)
 
+[交互布样](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/?lang=zh)
+
 手指握住道具时看起来别扭，问题出在骨骼朝向、指尖形状，还是指甲贴图？用同机位对照缩小范围，再查网格、材质和动作，每次验证一个判断。
 
 **两款数字手办 · 12 段动作 · 68 种有序切换验证**

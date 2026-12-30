@@ -4,6 +4,8 @@
 
 [简体中文](README.zh-CN.md) · [Workflow](docs/workflow.md) · [Command reference](docs/commands.md) · [Visual QA](docs/qa.md) · [Release v1.0.0](RELEASE.md)
 
+[Interactive fabric study](https://yanxingsheng2021gz-max.github.io/AI-Figure-Studio/)
+
 A hand looks wrong around a prop. Is the bone rotated, the fingertip compressed, or the nail texture off center? AI Figure Studio pairs matched views with mesh, material and motion checks so you can test one explanation at a time.
 
 **Two figures · 12 animation clips · 68 ordered transitions checked**
